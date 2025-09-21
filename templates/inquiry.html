@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Submit Inquiry</h2>
+<form method="POST">
+  <textarea class="form-control mb-2" name="message" placeholder="Enter your inquiry..." required></textarea>
+  <button class="btn btn-primary" type="submit">Submit</button>
+</form>
+
+<h3 class="mt-4">Your Inquiries</h3>
+<ul class="list-group">
+{% for i in inquiries %}
+  <li class="list-group-item">{{ i.message }} <br><small class="text-muted">on {{ i.created_at }}</small></li>
+{% else %}
+  <li class="list-group-item">No inquiries yet.</li>
+{% endfor %}
+</ul>
+{% endblock %}
+

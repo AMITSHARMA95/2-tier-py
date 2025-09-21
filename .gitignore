@@ -1,0 +1,15 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.env
+venv/
+.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
